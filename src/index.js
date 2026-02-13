@@ -1,9 +1,14 @@
-import React from "react";
-import { createRoot } from "react-dom/client";
+package src;
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App.jsx';
 
-function App() {
-  return <h1>Hello from Minimal React App!</h1>;
+const rootElement = document.getElementById('root');
+if (rootElement) {
+  const root = createRoot(rootElement);
+  root.render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
 }
-
-const root = createRoot(document.getElementById("root"));
-root.render(<App />);
